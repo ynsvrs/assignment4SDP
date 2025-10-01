@@ -1,0 +1,3 @@
+interface Flavor {
+    void displayFlavor();
+}
